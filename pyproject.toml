@@ -11,6 +11,7 @@ flake8 = "^7.3.0"
 isort = "^8.0.1"
 mypy = "^2.3.0"
 requests = "^2.34.2"
+psycopg2-binary = "^2.9.12"
 
 
 [build-system]
