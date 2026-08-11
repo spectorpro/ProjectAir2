@@ -9,7 +9,7 @@ CREATE TABLE IF NOT EXISTS countries (
 
 CREATE TABLE IF NOT EXISTS aeroplanes (
     icao24 VARCHAR(8) PRIMARY KEY,
-    callsign VARCHAR(20) NOT NULL,
+    callsign VARCHAR(255),
     origin_country VARCHAR(255),
     time_position DOUBLE PRECISION,
     last_contact DOUBLE PRECISION,
